@@ -1,0 +1,26 @@
+<section class="portfolio py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">PORTFOLIO COMPONENT</h2>
+
+    <div class="row g-4">
+      @for (item of portfolioItems; track item) {
+      <div class="col-md-4" (click)="openModal(item)">
+        <div class="card-wrapper position-relative">
+          <img [src]="item.image" class="img-fluid" />
+          <div class="overlay d-flex justify-content-center align-items-center">
+            <i class="fa fa-plus fa-2x text-white"></i>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+
+  @if (selectedItem) {
+  <div class="modal-backdrop" (click)="closeModal()">
+    <div class="modal-content p-4" (click)="$event.stopPropagation()">
+      <img [src]="selectedItem.image" class="img-fluid" />
+    </div>
+  </div>
+  }
+</section>

@@ -1,0 +1,21 @@
+.about-section {
+  height: 100vh;
+  background-color: #1abc9c;
+  padding-top: 100px !important;
+  text-align: center;
+}
+
+
+.aboute-title {
+  font-size: 40px;
+}
+.divider .line {
+  width: 60px;
+  height: 3px;
+  background-color: white;
+}
+
+.divider .star {
+  font-size: 20px;
+  color: white;
+}

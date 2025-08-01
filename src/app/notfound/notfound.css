@@ -1,0 +1,23 @@
+.main-sec {
+  padding: 100px !important;
+}
+h2 {
+  color: #2c3e50;
+}
+
+.not-found-img {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+
+.main-sec .btn {
+  margin-top: 10px;
+  margin-left: 40px;
+  background-color: #1abc9c; /* teal */
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  text-transform: capitalize;
+}

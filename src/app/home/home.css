@@ -1,0 +1,20 @@
+.hero {
+  height: 100vh;
+  background-color: #1abc9c;
+  padding-top: 100px; /* ensure not hidden behind navbar */
+}
+
+.avatar {
+  width: 260px;
+  height: 260px;
+}
+
+.divider .line {
+  width: 60px;
+  height: 3px;
+  background-color: white;
+}
+
+.divider .star {
+  font-size: 20px;
+}
